@@ -1,14 +1,5 @@
-import javax.swing.*;
 import java.awt.*;
-
-/**
- * Main class
- * Creates the SwingUtilities invoke later
- * Initializes the GamePanel object and adds sprites
- *
- * @author Purdue CS
- * @version April 10, 2026
- */
+import javax.swing.*;
 
 public class Main {
 
