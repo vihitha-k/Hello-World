@@ -1,18 +1,8 @@
-## Getting Started
+Game Name: Hello? World?
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
-
-## Folder Structure
-
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Compiling and Running the code:
+- Ensure you have a recent version of Java installed (ideally, the most recent).
+- To compile and run the game itself, use the command java Main.java in your terminal.
+- To compile and run the tests, use:
+javac -cp junit-platform-console-standalone-1.14.3.jar *.java
+java -jar junit-platform-console-standalone-1.14.3.jar execute -cp . --scan-class-path
